@@ -1,0 +1,11 @@
+vendor
+.git
+.gitignore
+!docker/apache.conf
+Dockerfile
+README.md
+LICENSE
+phpunit.xml.dist
+writable/*
+!writable/.htaccess
+!writable/index.html
